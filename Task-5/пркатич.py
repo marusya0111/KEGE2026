@@ -47,6 +47,39 @@
 # print(bin(2027))
 # 11111101011
 
+# a = []
+# for N in [4]:
+#     R = bin(N)[2:]
+#     if R.count("1") %2 ==0:
+#         R = "10" + R[2:] + "0"
+#     else:
+#         R = "11" + R[2:] + "1"
+#     R = int(R,2)
+# print(R)
+#     if R <=19:
+#         a.append(N)
+# print(max(a))
+
+from string import printable as alph
+def conv(num,sys):
+    res = ""
+    while num:
+        res = res + alph[num%sys]
+        num = num//sys
+    return res[::-1] if res else 0
+a = []
+for N in [12]:
+    R = conv(N,3)
+    if N % 3==0:
+        R = "1" + str(R) + "02"
+    else:
+        ost = conv((N%3)*5,3)
+        R = R + str(ost)
+    R = int(R,3)
+print(R)
+#     if R >= 177:
+#         a.append(N)
+# print(min(a))
 
 
 
