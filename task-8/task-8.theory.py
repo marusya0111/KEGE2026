@@ -1,8 +1,8 @@
 # from itertools import *
 #Буквы в алфавитном порядке
-alph = sorted("АВЛОР")
+# alph = sorted("АВЛОР")
 #Буквы в обратном алфавитном порядке
-alph = sorted("АВЛОР",reverse = True)
+# alph = sorted("АВЛОР",reverse = True)
 
 # # Формирует все возможные комбинации с повторениями
 # for val in product("фокус",repeat = 5):
@@ -25,6 +25,10 @@ alph = sorted("АВЛОР",reverse = True)
 #     if s[0] != "Я" and s.count("Ь")<=1 and "ЯЯ" not in s:
 #         print(num)
 
+#формирует все возможные перестановки
+from itertools import *
+for i in set(permutations("123")):
+    val = "".join(i)
 
 
 
