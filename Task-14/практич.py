@@ -32,3 +32,51 @@
 #         print(num//21)
 
 
+# c = 0
+# num = 2*729**1021 - 2*243**1022 + 81**1023- 2*27**1024 - 1025
+# while num:
+#     if num % 3 ==0:
+#         c+=1
+#     num =num//3
+# print(c)
+
+# from string import printable as alph
+# for x in alph[:29]:
+#     num_1 = int(f"923{x}874",29)
+#     num_2 = int(f"524{x}6152",29)
+#     num = num_1 + num_2
+#     if num%28 == 0:
+#         print(num//28)
+
+
+from string import printable as alph
+for x in alph[:27]:
+    num = 3*27**9 + 2*27**6 +27**3 - x
+    if num%28 == 0:
+        print(num//28)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

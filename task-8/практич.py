@@ -56,6 +56,49 @@ from string import printable as alph
 #         if  num_1 + num_2 + num_3 == 23593399:
 #             print(p*s)
 
+from itertools import product
+from string import printable as alph
+k = 0
+c = 0
+for i in product(sorted("ЦВЕТОК"),repeat = 6):
+    s = "".join(i)
+    k +=1
+    if k % 2 != 0 and s.count("В") == 0 and s.count("Е") == 0 or s.count("К") == 0 and s.count("Т") == 2 and s.count("Ц") == 1:
+        c+=1
+print(c)
+#
+# k =0
+# for i in product(alph[:7],repeat = 7):
+#     s = "".join(i)
+#     if s[0] != "0":
+#         for i in"0246":
+#             s = s.replace(i,"*")
+#         if s.count("*") == 2:
+#             k +=1
+# print(k)
+
+#5
+# a = []
+# for N in [5]:
+#     R = bin(N)[2:]
+#     if N % 2 ==0:
+#         R = "10" + R
+#     else:
+#         R = "1" + R + "01"
+#     R = int(R,2)
+# print(R)
+#     if R >= 190:
+#         a.append(N)
+# print(min(a))
+
+# k =0
+# for i in product("ДГИАШЭ", repeat = 5):
+#     s = "".join(i)
+#     if (s[0] not in "ИАЭ") or (s[-1] not in "ДГШ"):
+#         k+=1
+# print(k)
+
+
 
 
 
