@@ -56,16 +56,16 @@ from string import printable as alph
 #         if  num_1 + num_2 + num_3 == 23593399:
 #             print(p*s)
 
-from itertools import product
-from string import printable as alph
-k = 0
-c = 0
-for i in product(sorted("ЦВЕТОК"),repeat = 6):
-    s = "".join(i)
-    k +=1
-    if k % 2 != 0 and s.count("В") == 0 and s.count("Е") == 0 or s.count("К") == 0 and s.count("Т") == 2 and s.count("Ц") == 1:
-        c+=1
-print(c)
+# from itertools import product
+# from string import printable as alph
+# k = 0
+# c = 0
+# for i in product(sorted("ЦВЕТОК"),repeat = 6):
+#     s = "".join(i)
+#     k +=1
+#     if k % 2 != 0 and s.count("В") == 0 and s.count("Е") == 0 or s.count("К") == 0 and s.count("Т") == 2 and s.count("Ц") == 1:
+#         c+=1
+# print(c)
 #
 # k =0
 # for i in product(alph[:7],repeat = 7):
@@ -99,9 +99,22 @@ print(c)
 # print(k)
 
 
+from itertools import product
+k = 0
+from string import printable as alph
+for i in product(alph[:9],repeat = 5):
+    s = "".join(i)
+    if s[0] != 0 and s.count("5") ==1 and "11" not in s and "22" not in s and "33" not in s and "44" not in s and "55" not in s and "66" not in s and "77" not in s and "88" not in s:
+        k +=1
+print(k)
 
 
-
-
+# from itertools import product
+# k = 0
+# for i in product(sorted("ПЛАНЕР"),repeat = 6):
+#      s = "".join(i)
+#      k +=1
+#      if k% 2 != 0 and s.count("П") == 0 and s.count("Р") == 0 and s.count("А") == 2 and s.count("Н") == 1:
+#          print(k)
 
 

@@ -68,24 +68,46 @@
 # (4*21+17*9)-4*9
 
 
+# from turtle import *
+# screensize(10_000,10_000)
+# tracer(0)
+# k = 10
+#
+# for i in range(3):
+#     fd(27*k)
+#     rt(90)
+#     fd(12*k)
+#     rt(90)
+# up()
+# fd(4*k)
+# rt(90)
+# fd(6*k)
+# lt(90)
+# down()
+# for i in range(4):
+#     fd(83*k)
+#     rt(90)
+#     fd(77*k)
+#     rt(90)
+
 from turtle import *
 screensize(10_000,10_000)
 tracer(0)
 k = 10
 
-for i in range(3):
-    fd(27*k)
+for i in range(8):
+    fd(16*k)
     rt(90)
-    fd(12*k)
+    fd(22*k)
     rt(90)
 up()
-fd(4*k)
+fd(5*k)
 rt(90)
-fd(6*k)
+fd(5*k)
 lt(90)
 down()
-for i in range(4):
-    fd(83*k)
+for i in range(8):
+    fd(52*k)
     rt(90)
     fd(77*k)
     rt(90)
@@ -94,11 +116,12 @@ for i in range(4):
 
 
 
-for x in range(0,28):
-    for y in range(-12,1):
-        teleport(x*k,y*k)
-        dot(3,"red")
 
+
+for x in range(5,17):
+    for y in range(-22, -4):
+        teleport(x*k, y*k)
+        dot(3,"red")
 update()
 done()
-print((28*13)+(84*78)-(28*13))
+print(11*17)

@@ -60,27 +60,47 @@
 #         a.append(N)
 # print(max(a))
 
+# from string import printable as alph
+# def conv(num,sys):
+#     res = ""
+#     while num:
+#         res = res + alph[num%sys]
+#         num = num//sys
+#     return res[::-1] if res else 0
+# a = []
+# for N in [12]:
+#     R = conv(N,3)
+#     if N % 3==0:
+#         R = "1" + str(R) + "02"
+#     else:
+#         ost = conv((N%3)*5,3)
+#         R = R + str(ost)
+#     R = int(R,3)
+# print(R)
+#     if R >= 177:
+#         a.append(N)
+# print(min(a))
 from string import printable as alph
 def conv(num,sys):
     res = ""
     while num:
         res = res + alph[num%sys]
         num = num//sys
-    return res[::-1] if res else 0
+    return res[::-1] if res else "0"
 a = []
 for N in [12]:
     R = conv(N,3)
-    if N % 3==0:
-        R = "1" + str(R) + "02"
+    if N % 3 ==0:
+        R = "1" + R + "02"
     else:
-        ost = conv((N%3)*5,3)
-        R = R + str(ost)
+        ost = (N % 3)*4
+        osti = conv(ost,3)
+        R = R + str(osti)
     R = int(R,3)
 print(R)
-#     if R >= 177:
+#     if R < 199:
 #         a.append(N)
-# print(min(a))
-
+# print(max(a))
 
 
 
